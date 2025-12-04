@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Визитка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="hero" id="home">
+    <header class="header">
+        <nav class="nav">
+        <a class="logo" href="#">
+                <img src="visitka.jpg" alt="Лого" class="logo-image">
+                DT65
+            </a>
+
+
+            
+            <ul class="nav-list">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#achievements">Достижения</a></li>
+                <li><a href="#technologies">Стек технологий</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+            <div class="burger-menu" id="burgerMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <div class="photo-pattern">
+        <img src="uzor1.png" alt="Узор 1" class="pattern-photo">
+        <img src="uzor1.png" alt="Узор 3" class="pattern-photo">
+        <img src="uzor3.png" alt="Вертикальный узор" class="pattern-photo" data-vertical="top">
+        <img src="uzor1.png" alt="Вертикальный узор" class="pattern-photo" data-vertical="bottom">
+    </div>
+
+    <div class="container">
+        <div class="hero-content">
+            <h1>Привет! Я Дарья — C++, Qt, Rust, Web-разработчик</h1>
+            <h2>Создаю быстрые, адаптивные и современные приложения и веб-сайты.</h2>
+            <p>Специализируюсь на бэкенд- и фронтенд-разработке, превращая макеты в интерактивные и удобные интерфейсы и приложения. Использую современный стек технологий для достижения результата.</p>
+
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Связаться со мной</a>
+                <a href="#portfolio" class="btn btn-secondary">Посмотреть работы</a>
+            </div>
+
+            <div class="social-links">
+                <!-- иконки соцсетей -->
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="me.jpg" alt="Фото Дарья">
+        </div>
+    </div>
+<!--
+ <div class="cookie-container">
+        <div class="cookie-trigger" onclick="activateRobot()">
+            <div class="cookie">
+                <div class="cookie-chip"></div>
+                <div class="cookie-chip"></div>
+                <div class="cookie-chip"></div>
+            </div>
+        </div>
+    </div>
+-->
+
+<!-- На это -->
+<div class="cookie-container">
+<div class="cookie-trigger" onclick="activateRobot('robot')">
+    <div class="cookie-emoji">🍪</div>
+</div>    
+</div>
+    <a href="#portfolio" class="scroll-down-link">
+        <span>Мои работы</span>
+    </a>
+
+
+    
+    <!-- Робот 
+    <div class="robot" id="robot">
+        <div class="robot-head">
+            <div class="robot-eye left-eye"></div>
+            <div class="robot-eye right-eye"></div>
+            <div class="robot-mouth"></div>
+        </div>
+        <div class="robot-body">
+            <div class="robot-arm left-arm"></div>
+            <div class="robot-arm right-arm"></div>
+        </div>
+    </div>
+</div>
+-->
+
+  <!-- РОБОТ GIGACHAT С ШЛЕЙФОМ -->
+    <div class="robot-gigachat" id="robot">
+        <img src="GigaChat.png" alt="GigaChat Робот" class="gigachat-image">
+        <!-- СИНИЙ ШЛЕЙФ -->
+        <div class="robot-trail"></div>
+        <!-- СВЕЧЕНИЕ СНИЗУ -->
+        <div class="robot-glow"></div>
+    </div>
+
+    <audio id="robotAudio" preload="auto">
+        <source src="zagruzau_ser.wav" type="audio/wav">
+    </audio>
+
+<script src="script.js"></script>
+    
+</section>
+
+<!--
+<div class="video-background">
+        <video autoplay muted loop playsinline class="video-bg">
+            <source src="video.mp4" type="video/mp4">
+
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+-->
+
+<!-- Секция "Портфолио" -->
+<!-- Секция "Портфолио" -->
+<section class="portfolio-section" id="portfolio">
+
+
+
+    <div class="portfolio-container">
+<!--
+        <div class="side-image left-bottom">
+        <img src="D.png" alt="Декоративный элемент" class="tilted-image">
+    </div>
+    <div class="side-image right-bottom">
+        <img src="T.png" alt="Декоративный элемент" class="tilted-image">
+    </div>
+-->
+
+ <!-- Активатор -->
+    <div class="activator-container">
+        <div class="activator" onclick="activateRobot('robot-portfolio')">
+            <div class="activator-emoji">🍓</div>
+        </div>
+    </div>
+    
+    <!-- Робот для этой секции -->
+    <div class="robot-gigachat" id="robot-portfolio">
+        <img src="GigaChat.png" alt="GigaChat Робот" class="gigachat-image">
+        <div class="robot-trail"></div>
+    </div>
+
+
+        <h2 class="section-title">Мои Работы</h2>
+       <!-- <p class="section-subtitle">Реализованные проекты и приложения</p>-->
+        
+        <div class="portfolio-grid">
+            <!-- Проект 1 - Jarvis -->
+            <div class="portfolio-card">
+                <div class="portfolio-header">
+                    <span class="project-emoji">🤖</span>
+                </div>
+                
+                <div class="portfolio-body">
+                    <h3 class="portfolio-title">Jarvis - Голосовой ассистент</h3>
+                    <p class="portfolio-description">
+                        Персональный помощник на C++ с распознаванием команд через ключевые слова. 
+                        Воспроизводит звуковые эффекты, интегрируется с браузером и выполняет 
+                        пользовательские запросы автоматически.
+                    </p>
+                </div>
+                
+                <div class="portfolio-tech-wrapper">
+                    <div class="portfolio-tech">
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">irrKlang</span>
+                        <span class="tech-tag">Многопоточность</span>
+                    </div>
+                </div>
+                
+                <div class="portfolio-footer">
+                    <div class="portfolio-links">
+                        <a href="https://github.com/DT6503/Jarvis_Final.git" target="_blank" class="portfolio-link">Jarvis</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Проект 2 - Веб-сервер -->
+            <div class="portfolio-card">
+                <div class="portfolio-header">
+                    <span class="project-emoji">🌐</span>
+                </div>
+                
+                <div class="portfolio-body">
+                    <h3 class="portfolio-title">Асинхронный HTTP-сервер</h3>
+                    <p class="portfolio-description">
+                        Высокопроизводительный веб-сервер на C++ с поддержкой асинхронных операций 
+                        через корутины. Обрабатывает GET-запросы с маршрутизацией, логированием 
+                        и отправкой ответов с HTTP-заголовками.
+                    </p>
+                </div>
+                
+                <div class="portfolio-tech-wrapper">
+                    <div class="portfolio-tech">
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">Boost.Asio</span>
+                        <span class="tech-tag">Корутины</span>
+                    </div>
+                </div>
+                
+                <div class="portfolio-footer">
+                    <div class="portfolio-links">
+                        <a href="https://github.com/DT6503/Rest-server" target="_blank" class="portfolio-link">Web-server</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Проект 3 - Qt игры -->
+            <div class="portfolio-card">
+                <div class="portfolio-header">
+                    <span class="project-emoji">🎮</span>
+                </div>
+                
+                <div class="portfolio-body">
+                    <h3 class="portfolio-title">Обучающие игры на Qt</h3>
+                    <p class="portfolio-description">
+                        Три мини-игры для развития когнитивных способностей и скорости реакции. 
+                        "Весёлая ферма" тренирует координацию, "Светофор" - скорость реакции, 
+                        "Реакция на звук" - слуховое восприятие с уровнями сложности.
+                    </p>
+                </div>
+                
+                <div class="portfolio-tech-wrapper">
+                    <div class="portfolio-tech">
+                        <span class="tech-tag">C++</span>
+                        <span class="tech-tag">Qt</span>
+                        <span class="tech-tag">UI/UX</span>
+                    </div>
+                </div>
+                
+                <div class="portfolio-footer">
+                    <div class="portfolio-links">
+                        <a href="https://github.com/DT6503/Pig.git" target="_blank" class="portfolio-link">Ферма</a>
+                        <a href="https://github.com/DT6503/TrafficLight.git" target="_blank" class="portfolio-link">Светофор</a>
+                        <a href="https://github.com/DT6503/SoundReaction.git" target="_blank" class="portfolio-link">Звук</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Проект 4 - RPA робот -->
+            <div class="portfolio-card">
+                <div class="portfolio-header">
+                    <span class="project-emoji">⚙️</span>
+                </div>
+                
+                <div class="portfolio-body">
+                    <h3 class="portfolio-title">RPA-робот для парсинга</h3>
+                    <p class="portfolio-description">
+                        Автоматизированная система мониторинга цен и наличия товаров на маркетплейсах. 
+                        Интегрируется с Google Sheets API, выполняет парсинг данных, валидацию 
+                        и визуализацию изменений в реальном времени.<br>
+                        <br>
+                    </p>
+                </div>
+                
+                <div class="portfolio-tech-wrapper">
+                    <div class="portfolio-tech">
+                        <span class="tech-tag">R</span>
+                        <span class="tech-tag">Google API</span>
+                        <span class="tech-tag">Парсинг</span>
+                    </div>
+                </div>
+                
+                <div class="portfolio-footer">
+                    <div class="portfolio-links">
+                        <a href="https://drive.google.com/drive/folders/13m2WMgxOv79Lxvxk-4ppI-" target="_blank" class="portfolio-link">Сертификаты</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Проект 5 - Moodle -->
+ <div class="portfolio-card">
+    <div class="portfolio-header">
+        <span class="project-emoji">🎓</span>
+    </div>
+    
+    <div class="portfolio-body">
+        <h3 class="portfolio-title">Учебный курс по УИТП на Moodle</h3>
+        <p class="portfolio-description">
+            Разработка образовательного курса по Управлению IT проектами на платформе Moodle. 
+            Создание структуры курса, подготовка материалов, верстка контента 
+            и настройка системы оценивания для эффективного обучения.<br>
+            <br>
+        </p>
+    </div>
+    
+    <div class="portfolio-tech-wrapper">
+        <div class="portfolio-tech">
+            <span class="tech-tag">Moodle</span>
+            <span class="tech-tag">Html/CSS</span>
+            <span class="tech-tag">JavaScript</span>
+        </div>
+    </div>
+    
+    <div class="portfolio-footer">
+        <div class="portfolio-links">
+            <a href="#" target="_blank" class="portfolio-link">Посмотреть проект</a>
+        </div>
+    </div>
+</div>
+
+
+
+             <!-- Проект 4 - RPA робот -->
+            <div class="portfolio-card">
+                <div class="portfolio-header">
+                    <span class="project-emoji">⚙️</span>
+                </div>
+                
+                <div class="portfolio-body">
+                    <h3 class="portfolio-title">RPA-робот для парсинга</h3>
+                    <p class="portfolio-description">
+                        Автоматизированная система мониторинга цен и наличия товаров на маркетплейсах. 
+                        Интегрируется с Google Sheets API, выполняет парсинг данных, валидацию 
+                        и визуализацию изменений в реальном времени.<br>
+                        <br>
+                    </p>
+                </div>
+                
+                <div class="portfolio-tech-wrapper">
+                    <div class="portfolio-tech">
+                        <span class="tech-tag">R</span>
+                        <span class="tech-tag">Google API</span>
+                        <span class="tech-tag">Парсинг</span>
+                    </div>
+                </div>
+                
+                <div class="portfolio-footer">
+                    <div class="portfolio-links">
+                        <a href="https://drive.google.com/drive/folders/13m2WMgxOv79Lxvxk-4ppI-" target="_blank" class="portfolio-link">Сертификаты</a>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+      
+ </div>
+   
+
+
+</section>
+
+
+
+<!-- Секция "Достижения" - особенный дизайн -->
+<section class="achievements-section" id="achievements">
+
+
+    
+<!---->
+<div class="video-background">
+        <video autoplay muted loop playsinline class="video-bg">
+            <source src="video.mp4" type="video/mp4">
+
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+<!-- Узоры по бокам
+    <div class="pattern-left">
+        <img src="r1.png" alt="Узор слева" class="side-pattern">
+    </div>
+    <div class="pattern-right">
+        <img src="r1.png" alt="Узор справа" class="side-pattern">
+    </div> -->
+
+
+    
+
+    <div class="achievements-container">
+
+
+        <h2 class="section-title">Мои Достижения</h2>
+       <!-- <p class="section-subtitle">Профессиональные успехи и признание</p>-->
+        
+        <div class="achievements-timeline">
+            <!-- Достижение 1 -->
+            
+            <!-- Достижение 2 -->
+            <div class="achievement-item">
+                <div class="achievement-badge">
+                    <span class="badge-icon">🎓</span>
+                    <div class="badge-line"></div>
+                </div>
+                <div class="achievement-content">
+                    <h3 class="achievement-title">Высшее образование</h3>
+                    <span class="achievement-date">Сентябрь 2023 – Настоящее время</span>
+                    <p class="achievement-description">
+                        Учусь в Академии управления при Президенте Республики Беларусь по специальности 
+                        "Управление информационными ресурсами".
+                    </p>
+                    <div class="achievement-meta">
+                        <span class="meta-item">Академия управления</span>
+                        <span class="meta-item">Бакалавриат</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Достижение 3 -->
+            <div class="achievement-item">
+                <div class="achievement-badge">
+                    <span class="badge-icon">📜</span>
+                    <div class="badge-line"></div>
+                </div>
+                <div class="achievement-content">
+                    <h3 class="achievement-title">Сертификация</h3>
+                    <span class="achievement-date">2024 год</span>
+                    <p class="achievement-description">
+                        Получила сертификаты по четырём платформам.
+                        Разработала автоматизированную систему мониторинга для бизнеса.
+                    </p>
+                    <div class="achievement-meta">
+                        <span class="meta-item">4 сертификата</span>
+                        <span class="meta-item">Разработка</span>
+                    </div>
+                    <div class="achievement-links">
+                        <a href="https://drive.google.com/drive/folders/13m2WMgxOv79Lxvxk-4" 
+                           target="_blank" class="achievement-link">Посмотреть сертификаты</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Достижение 4 -->
+            <div class="achievement-item">
+                <div class="achievement-badge">
+                    <span class="badge-icon">🌍</span>
+                    <div class="badge-line"></div>
+                </div>
+                <div class="achievement-content">
+                    <h3 class="achievement-title">Английский язык B1</h3>
+                    <span class="achievement-date">Постоянное развитие</span>
+                    <p class="achievement-description">
+                        Владею английским языком на уровне B1, что позволяет читать техническую документацию, 
+                        участвовать в международных проектах и продолжать профессиональное развитие.
+                    </p>
+                    <div class="achievement-meta">
+                        <span class="meta-item">Уровень B1</span>
+                        <span class="meta-item">Intermediate</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Достижение 5 -->
+            <div class="achievement-item">
+                <div class="achievement-badge">
+                    <span class="badge-icon">💼</span>
+                    <div class="badge-line"></div>
+                </div>
+                <div class="achievement-content">
+                    <h3 class="achievement-title">Учебный проект Moodle</h3>
+                    <span class="achievement-date">2024 год</span>
+                    <p class="achievement-description">
+                        Участвовала в разработке образовательного курса в Moodle в роли ведущего разработчика 
+                        и верстальщика. Применила навыки веб-разработки в реальном проекте. Получила практический опыт 
+        работы по методологиям Kanban, Scrum и Agile. Выступала в роли тимлида, освоила все связанные 
+        с этой позицией полномочия и обязанности: распределение задач, контроль сроков, координация 
+        команды и проведение ежедневных встреч.
+                    </p>
+                    <div class="achievement-meta">
+                        <span class="meta-item">Moodle</span>
+                        <span class="meta-item">Веб-разработка</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+  <!-- Активатор -->
+    <div class="activator-container">
+        <div class="activator" onclick="activateRobot('robot-achievements')">
+            <div class="activator-emoji">🍯</div>
+        </div>
+    </div>
+    
+    <!-- Робот для этой секции -->
+    <div class="robot-gigachat" id="robot-achievements">
+        <img src="GigaChat.png" alt="GigaChat Робот" class="gigachat-image">
+        <div class="robot-trail"></div>
+    </div>
+
+</section>
+
+
+
+ <!-- Секция "Технологии" -->
+    <section class="technologies-section" id="technologies">
+
+
+<!-- НОВЫЕ - верхние -->
+   <!-- <div class="side-image left-top">
+        <img src="bu.png" alt="Декоративный элемент" class="tilted-image">
+    </div>
+    <div class="side-image right-top">
+        <img src="bu1.png" alt="Декоративный элемент" class="tilted-image">
+    </div>
+    <div class="side-image left-bottom1">
+        <img src="bu3.png" alt="Декоративный элемент" class="tilted-image">
+    </div>-->
+
+        <div class="technologies-container">
+            <h2 class="section-title">Стек технологий</h2>
+           
+            <div class="technologies-grid">
+                <!-- Технология 1 - C++ -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <img src="С.png" alt="C++" class="tech-icon-image">
+                    </div>
+                    <h3 class="tech-title">C++</h3>
+                    <p class="tech-description">
+                        Разработка высокопроизводительных приложений, системного программного обеспечения 
+                        и игровых движков. Опыт работы с STL, шаблонами, многопоточностью и оптимизацией памяти.
+                    </p>
+                    <div class="tech-features">
+                        <span class="tech-feature">STL</span>
+                        <span class="tech-feature">Многопоточность</span>
+                        <span class="tech-feature">Шаблоны</span>
+                    </div>
+                    <div class="tech-level">
+                        <div class="level-bar">
+                            <div class="level-fill" style="--level: 90%"></div>
+                        </div>
+                        <span class="level-text">Продвинутый</span>
+                    </div>
+                </div>
+
+                <!-- Технология 2 - Qt -->
+                <div class="tech-card">
+                      <div class="tech-icon">
+                        <img src="Qt.png" alt="C++" class="tech-icon-image">
+                    </div>
+                    <h3 class="tech-title">Qt Framework</h3>
+                    <p class="tech-description">
+                        <br>
+                        Создание кроссплатформенных desktop-приложений с современным UI/UX. 
+                        Работа с QWidgets, QML, сигналами и слотами, интеграция с базами данных.
+                    </p>
+                    <div class="tech-features">
+                        <span class="tech-feature">QWidgets</span>
+                        <span class="tech-feature">QML</span>
+                        <span class="tech-feature">Сигналы/Слоты</span>
+                    </div>
+                    <div class="tech-level">
+                        <div class="level-bar">
+                            <div class="level-fill" style="--level: 85%"></div>
+                        </div>
+                        <span class="level-text">Продвинутый</span>
+                    </div>
+                </div>
+
+                <!-- Технология 3 - Rust -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                       <img src="Rust.png" alt="C++" class="tech-icon-image">
+                    </div>
+                    <h3 class="tech-title">Rust</h3>
+                    <p class="tech-description">
+                        <br>
+                        Разработка безопасных и эффективных системных приложений. 
+                        Владение системой владения, трейтами, макросами и асинхронным программированием.
+                    </p>
+                    <div class="tech-features">
+                        <span class="tech-feature">Ownership</span>
+                        <span class="tech-feature">Async/Await</span>
+                        <span class="tech-feature">Macros</span>
+                    </div>
+                    <div class="tech-level">
+                        <div class="level-bar">
+                            <div class="level-fill" style="--level: 75%"></div>
+                        </div>
+                        <span class="level-text">Средний</span>
+                    </div>
+                </div>
+
+                <!-- Технология 4 - Веб-разработка -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <img src="Html.png" alt="C++" class="tech-icon-image">
+                    </div>
+                    <h3 class="tech-title">Веб-разработка</h3>
+                    <p class="tech-description">
+                        <br><br>
+                        Full-stack разработка: HTML5, CSS3, JavaScript.
+                    </p>
+                    <div class="tech-features">
+                        <span class="tech-feature">HTML</span>
+                        <span class="tech-feature">CSS</span>
+                        <span class="tech-feature">JavaScript</span>
+                    </div>
+                    <div class="tech-level">
+                        <div class="level-bar">
+                            <div class="level-fill" style="--level: 80%"></div>
+                        </div>
+                        <span class="level-text">Начальный</span>
+                    </div>
+                </div>
+
+                <!-- Технология 5 - Базы данных -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                      <img src="Access.png" alt="C++" class="tech-icon-image">
+                    </div>
+                    <h3 class="tech-title">Базы данных</h3>
+                    <p class="tech-description">
+                        <br>
+                        Проектирование и оптимизация реляционных (SQLite, Access) и NoSQL баз данных. 
+                        Написание сложных запросов, индексация, транзакции.
+                    </p>
+                    <div class="tech-features">
+                        <span class="tech-feature">SQLite</span>
+                        <span class="tech-feature">MySQL</span>
+                        <span class="tech-feature">Access</span>
+                    </div>
+                    <div class="tech-level">
+                        <div class="level-bar">
+                            <div class="level-fill" style="--level: 70%"></div>
+                        </div>
+                        <span class="level-text">Средний</span>
+                    </div>
+                </div>
+
+                <!-- Технология 6 - Git  -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                        <img src="Github.png" alt="C++" class="tech-icon-image">
+                    </div>
+                    <h3 class="tech-title">Git & GitHub</h3>
+                    <p class="tech-description">
+                        <br><br>
+                        Владение системой контроля версий Git. 
+                        Опыт работы с GitHub Actions, развертыванием приложений.
+                    </p>
+                    <div class="tech-features">
+                        <span class="tech-feature">Git</span>
+                        <span class="tech-feature">GitHub</span>
+                        
+                    </div>
+                    <div class="tech-level">
+                        <div class="level-bar">
+                            <div class="level-fill" style="--level: 80%"></div>
+                        </div>
+                        <span class="level-text">Продвинутый</span>
+                    </div>
+                </div>
+
+                <!-- Технология 7 - Компьютерные сети -->
+                <div class="tech-card">
+                    <div class="tech-icon">
+                       <img src="Net.png" alt="C++" class="tech-icon-image">
+                    </div>
+                    <h3 class="tech-title">Компьютерные сети</h3>
+                    <p class="tech-description">
+                        Глубокое понимание сетевых технологий, протоколов и архитектур. 
+                        Опыт настройки сетевого оборудования, диагностики и оптимизации сетевой инфраструктуры.
+                    </p>
+                    <div class="tech-features">
+                        <span class="tech-feature">TCP/IP</span>
+                        <span class="tech-feature">HTTP/HTTPS</span>
+                        <span class="tech-feature">DNS</span>
+                        <span class="tech-feature">WebSockets</span>
+                    </div>
+                    <div class="tech-level">
+                        <div class="level-bar">
+                            <div class="level-fill" style="--level: 85%"></div>
+                        </div>
+                        <span class="level-text">Продвинутый</span>
+                    </div>
+                </div>
+
+<!-- Технология 8 - RPA & Автоматизация -->
+<div class="tech-card">
+    <div class="tech-icon">
+        <img src="RPA1.png" alt="RPA" class="tech-icon-image">
+    </div>
+    <h3 class="tech-title">RPA & Автоматизация</h3>
+    <p class="tech-description">
+        Разработка роботизированных систем автоматизации процессов. 
+        Создание RPA-решений для парсинга данных, мониторинга цен и интеграции с API.
+    </p>
+    <div class="tech-features">
+        <span class="tech-feature">Парсинг данных</span>
+        <span class="tech-feature">Google API</span>
+        <span class="tech-feature">Автоматизация</span>
+        <span class="tech-feature">Мониторинг</span>
+    </div>
+    <div class="tech-level">
+        <div class="level-bar">
+            <div class="level-fill" style="--level: 80%"></div>
+        </div>
+        <span class="level-text">Продвинутый</span>
+    </div>
+</div>
+
+<!-- Технология 11 - Figma -->
+<div class="tech-card">
+    <div class="tech-icon">
+        <img src="Figma.png" alt="Figma" class="tech-icon-image">
+    </div>
+    <h3 class="tech-title">Figma</h3>
+    <p class="tech-description">
+        Создание прототипов и дизайн-макетов для веб-приложений и интерфейсов. 
+        Разработка UI/UX дизайна, работа с компонентами и авто-лейаутом.
+    </p>
+    <div class="tech-features">
+        <span class="tech-feature">Прототипирование</span>
+        <span class="tech-feature">UI Components</span>
+        <span class="tech-feature">Auto Layout</span>
+        <span class="tech-feature">Design Systems</span>
+    </div>
+    <div class="tech-level">
+        <div class="level-bar">
+            <div class="level-fill" style="--level: 70%"></div>
+        </div>
+        <span class="level-text">Средний</span>
+    </div>
+</div>
+
+            </div>
+        </div>
+
+
+<!-- Активатор -->
+    <div class="activator-container">
+        <div class="activator" onclick="activateRobot('robot-technologies')">
+            <div class="activator-emoji">☕</div>
+        </div>
+    </div>
+    
+    <!-- Робот для этой секции -->
+    <div class="robot-gigachat" id="robot-technologies">
+        <img src="GigaChat.png" alt="GigaChat Робот" class="gigachat-image">
+        <div class="robot-trail"></div>
+    </div>
+
+    </section>
+
+<!-- Секция Контакты -->
+<section class="contact-section" id="contact">
+    <div class="contact-container">
+        <h2 class="section-title">Связаться со мной</h2>
+               
+        <div class="contact-content">
+           
+            <!-- Блок формы -->
+            <div class="contact-form-container">
+                <form class="contact-form" id="feedbackForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+                        <label for="name" class="form-label">Ваше имя</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+                        <label for="email" class="form-label">Ваш email</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " rows="5" required></textarea>
+                        <label for="message" class="form-label">Ваше сообщение</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary contact-btn">
+                        <span>Отправить сообщение</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+
+                    <div id="form-message" style="display: none; margin-top: 15px; padding: 10px; border-radius: 5px; text-align: center;"></div>
+                </form>
+            </div>
+            
+           <!-- Блок контактов - вертикально друг под другом -->
+<div class="contact-info-vertical">
+    <!-- Социальные сети -->
+    <div class="social-contact">
+        <h3 class="section-mini-title">Социальные сети</h3>
+        <div class="social-links-minimal">
+            <a href="https://t.me/TDashaT65" target="_blank" class="social-link-minimal">
+                <div class="social-badge">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.192l-1.762 8.4c-.125.565-.458.7-.93.437l-2.57-1.895-1.233 1.21c-.136.136-.25.25-.512.25l.183-2.873 4.762-4.33c.208-.188-.045-.29-.322-.1l-5.89 3.79-2.535-.79c-.552-.175-.562-.55.117-.82l9.87-3.79c.458-.175.86.128.71.82z"/>
+                    </svg>
+                    <div class="social-text-wrapper">
+                        <span class="social-name">Telegram</span>
+                        <span class="social-handle">@TDashaT65</span>
+                    </div>
+                </div>
+                <span class="social-username">@TDashaT65</span>
+            </a>
+            
+            <a href="https://www.instagram.com/talkodaria?igsh=MXJyeGV6azN3ejJvZw==" target="_blank" class="social-link-minimal">
+                <div class="social-badge">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                    <div class="social-text-wrapper">
+                        <span class="social-name">Instagram</span>
+                        <span class="social-handle">talkodaria</span>
+                    </div>
+                </div>
+                <span class="social-username">@talkodaria</span>
+            </a>
+            
+            <a href="https://vk.com/dariatalko" target="_blank" class="social-link-minimal">
+                <div class="social-badge">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93V15.07C2 20.67 3.33 22 8.93 22H15.07C20.67 22 22 20.67 22 15.07V8.93C22 3.33 20.67 2 15.07 2M18.15 16.27H16.69C16.14 16.27 15.97 15.82 15 14.83C14.12 14 13.74 13.88 13.53 13.88C13.24 13.88 13.15 13.96 13.15 14.38V15.69C13.15 16.04 13.04 16.26 12.11 16.26C10.57 16.26 8.86 15.32 7.66 13.59C5.85 11.05 5.36 9.13 5.36 8.75C5.36 8.54 5.43 8.34 5.85 8.34H7.32C7.69 8.34 7.83 8.5 7.97 8.9C8.69 10.96 10.38 12.93 11 12.93C11.24 12.93 11.31 12.85 11.31 12.46V10.59C11.31 9.57 11.64 9.47 11.87 9.47C12.03 9.47 12.24 9.55 12.55 9.84C13.2 10.42 14.12 11.84 14.65 12.69C14.87 13.03 15.04 13.14 15.33 13.14H16.8C17.24 13.14 17.43 12.86 17.29 12.46C17.07 11.86 16.12 10.66 15.45 9.87C15.16 9.53 15.07 9.37 15.07 9.13C15.07 8.95 15.12 8.73 15.5 8.73H18.15C18.59 8.73 18.76 8.95 18.69 9.41C18.53 10.56 17.06 12.3 16 13.23C15.68 13.52 15.5 13.74 15.5 13.92C15.5 14.08 15.62 14.31 16.05 14.76C16.95 15.69 17.87 16.87 18.23 17.46C18.42 17.79 18.32 18.27 17.88 18.27"/>
+                    </svg>
+                    <div class="social-text-wrapper">
+                        <span class="social-name">VK</span>
+                        <span class="social-handle">dariatalko</span>
+                    </div>
+                </div>
+                <span class="social-username">dariatalko</span>
+            </a>
+        </div>
+    </div>
+
+                <!-- Email карточка -->
+                  <h3 class="section-mini-title">Иной способ связаться со мной</h3>
+                <div class="email-card">
+                    
+                    <div class="email-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="email-content">
+                        <a href="mailto:dt656503@gmail.com" class="email-address">dt656503@gmail.com</a>
+                        <span class="email-note">Напишите мне на почту</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Локация с картой - растянута на всю ширину -->
+        <div class="location-section">
+            <div class="location-card">
+               <div class="location-header">
+    <div class="location-icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </div>
+    <div class="location-info">
+        <h3>Локация</h3>
+        <p>Минск, Центр Цифрового Развития</p>
+    </div>
+</div>
+                <div class="location-map">
+    <!-- Яндекс.Карты с маркером Центра Цифрового Развития -->
+    <iframe 
+        src="https://yandex.ru/map-widget/v1/?ll=27.588584%2C53.924621&z=17&pt=27.588584%2C53.924621%2Cpm2rdl&l=map"
+        width="100%" 
+        height="300" 
+        style="border:0; border-radius: 15px; filter: invert(90%) hue-rotate(180deg) contrast(85%);"
+        allowfullscreen="true">
+    </iframe>
+</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Активатор -->
+    <div class="activator-container">
+        <div class="activator" onclick="activateRobot('robot-contact')">
+            <div class="activator-emoji">🎂</div>
+        </div>
+    </div>
+    
+    <!-- Робот для этой секции -->
+    <div class="robot-gigachat" id="robot-contact">
+        <img src="GigaChat.png" alt="GigaChat Робот" class="gigachat-image">
+        <div class="robot-trail"></div>
+    </div>
+</section>
+
+
+<!-- После блока с картой, перед закрытием contact-container -->
+<div class="testimonial-section">
+    <div class="testimonial-card">
+        <div class="testimonial-icon">💬</div>
+        <div class="testimonial-content">
+            <h3>Ты уже работал со мной?</h3>
+            <p>Оставь отзыв о нашей совместной работе!</p>
+            <a href="testimonials.html" class="btn btn-primary testimonial-btn">
+                Оставить отзыв →
+            </a>
+        </div>
+    </div>
+</div>
+
+
+<!-- Футер -->
+<footer class="footer">
+    <div class="footer-container">
+        <!-- Верхняя часть футера -->
+        <div class="footer-main">
+            <!-- Лого и описание -->
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <img src="visitka.jpg" alt="Лого" class="logo-image">
+                    <span>DT65</span>
+                </a>
+                <p class="footer-description">
+                    Создаю быстрые и современные приложения. Открыта для новых проектов и сотрудничества.
+                </p>
+                <div class="footer-social">
+                    <a href="https://t.me/TDashaT65" target="_blank" class="social-link" title="Telegram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221l-1.97 9.28c-.145.658-.537.818-1.084.509l-3-2.21-1.447 1.394c-.14.14-.293.294-.673.294l.213-3.054 5.56-5.022c.241-.213-.054-.334-.373-.121l-6.869 4.326-2.96-.924c-.64-.203-.658-.64.135-.954l11.566-4.458c.534-.196 1.006.128.832.941z"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/DT6503" target="_blank" class="social-link" title="GitHub">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                   <a href="mailto:dt656503@gmail.com" class="social-link" title="Email">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+    </svg>
+</a>
+                </div>
+            </div>
+
+            <!-- Быстрые ссылки -->
+            <div class="footer-nav">
+                <h3 class="footer-title">Быстрые ссылки</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Наверх</a></li>
+                    <li><a href="#portfolio">Проекты</a></li>
+                    <li><a href="#technologies">Технологии</a></li>
+                    <li><a href="#contact">Написать мне</a></li>
+                </ul>
+            </div>
+
+            <!-- Для работодателей -->
+            <div class="footer-employers">
+                <h3 class="footer-title">Для работодателей</h3>
+                <ul class="footer-links">
+                    <li><a href="#portfolio">Посмотреть работы</a></li>
+                    <li><a href="#achievements">Опыт и достижения</a></li>
+                    <li><a href="#technologies">Мой стек технологий</a></li>
+                    <li><a href="#contact">Предложить проект</a></li>
+                </ul>
+            </div>
+
+            <!-- Ресурсы -->
+            <div class="footer-resources">
+                <h3 class="footer-title">Ресурсы</h3>
+                <ul class="footer-links">
+                    <li><a href="https://github.com/DT6503" target="_blank">Мой GitHub</a></li>
+                    <li><a href="#contact">Связаться со мной</a></li>
+                    <li><a href="#" onclick="downloadCV()">Скачать резюме</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Нижняя часть футера -->
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                <p>&copy; 2025 DT65. Все права защищены.</p>
+            </div>
+            <div class="footer-made">
+                <p>Не забывайте: хорошие разработчики как и хорошие роботы - требуют регулярной подзарядки и иногда виртуальных печенек! 🍪</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Уникальные аудио для каждого робота -->
+<audio id="robotAudio-home" preload="auto">
+    <source src="begin_use.mp3" type="audio/mp3">
+</audio>
+
+<audio id="robotAudio-portfolio" preload="auto">
+    <source src="portfolio_use6.mp3" type="audio/mp3">
+</audio>
+
+<audio id="robotAudio-achievements" preload="auto">
+    <source src="achievements_use3.mp3" type="audio/mp3">
+</audio>
+
+<audio id="robotAudio-technologies" preload="auto">
+    <source src="technologies_use3.mp3" type="audio/mp3">
+</audio>
+
+<audio id="robotAudio-contact" preload="auto">
+    <source src="contacts_use2.mp3" type="audio/mp3">
+</audio>
+
+<!-- УДАЛИТЕ старый audio элемент с id="robotAudio" -->
+    
+</body>
+
+<script>
+    //Формы - ПЕРЕНЕСИТЕ ЭТОТ КОД В САМЫЙ КОНЕЦ ФАЙЛА
+function initContactForm() {
+    const GETFORM_ENDPOINT = 'https://getform.io/f/azygkywb';
+    const feedbackForm = document.getElementById('feedbackForm');
+    
+    if (!feedbackForm) {
+        console.log('⏳ Форма еще не загружена, ждем...');
+        return;
+    }
+    
+    console.log('✅ Форма найдена!');
+    
+    feedbackForm.addEventListener('submit', function(event) {
+        event.preventDefault();
+        
+        const name = document.getElementById('name');
+        const email = document.getElementById('email'); 
+        const message = document.getElementById('message');
+        const messageEl = document.getElementById('form-message');
+        const btn = this.querySelector('.contact-btn');
+        
+        if (!name || !email || !message || !messageEl) {
+            console.error('❌ Не все элементы формы найдены!');
+            return;
+        }
+        
+        btn.disabled = true;
+        btn.innerHTML = '<span>Отправка...</span>';
+
+        const formData = {
+            name: name.value,
+            email: email.value,
+            message: message.value
+        };
+
+        console.log('📤 Отправка данных:', formData);
+
+        fetch(GETFORM_ENDPOINT, {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify(formData)
+        })
+        .then(response => {
+            console.log('📨 Ответ сервера:', response.status);
+            if (response.ok) {
+                messageEl.textContent = '✅ Сообщение отправлено!';
+                messageEl.style.display = 'block';
+                messageEl.style.background = '#d4edda';
+                messageEl.style.color = '#155724';
+                this.reset();
+            } else {
+                throw new Error(`HTTP error! status: ${response.status}`);
+            }
+        })
+        .catch(error => {
+            console.error('❌ Ошибка fetch:', error);
+            messageEl.textContent = '❌ Ошибка отправки';
+            messageEl.style.display = 'block';
+            messageEl.style.background = '#f8d7da';
+            messageEl.style.color = '#721c24';
+        })
+        .finally(() => {
+            btn.disabled = false;
+            btn.innerHTML = '<span>Отправить сообщение</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+            
+            setTimeout(() => {
+                if (messageEl) messageEl.style.display = 'none';
+            }, 5000);
+        });
+    });
+}
+
+
+// ИЛИ если форма загружается динамически, добавьте:
+setTimeout(initContactForm, 1000);
+</script>
+
+
+
+
+</html>
+
+
+
